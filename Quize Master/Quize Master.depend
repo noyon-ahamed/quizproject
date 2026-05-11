@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1778516623 source:c:\users\noyon\projects\flutter project\quiz game\src\main.c
+	<stdio.h>
+	<windows.h>
+	"../include/types.h"
+	"../include/ui.h"
+
+1778514406 c:\users\noyon\projects\flutter project\quiz game\include\types.h
+	<windows.h>
+
+1778430975 c:\users\noyon\projects\flutter project\quiz game\include\ui.h
+
+1778520950 source:c:\users\noyon\projects\flutter project\quiz game\src\quiz.c
+	<stdio.h>
+	<stdlib.h>
+	<ctype.h>
+	<time.h>
+	"../include/types.h"
+	"../include/quiz.h"
+	"../include/score.h"
+	"../include/utils.h"
+
+1778430983 c:\users\noyon\projects\flutter project\quiz game\include\quiz.h
+	"types.h"
+
+1778430993 c:\users\noyon\projects\flutter project\quiz game\include\score.h
+	"types.h"
+
+1778433232 c:\users\noyon\projects\flutter project\quiz game\include\utils.h
+
+1778433262 source:c:\users\noyon\projects\flutter project\quiz game\src\score.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../include/types.h"
+	"../include/score.h"
+	"../include/utils.h"
+
+1778433239 source:c:\users\noyon\projects\flutter project\quiz game\src\utils.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	"../include/utils.h"
+	"../include/types.h"
+
